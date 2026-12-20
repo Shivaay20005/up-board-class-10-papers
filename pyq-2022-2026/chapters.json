@@ -1,0 +1,654 @@
+{
+  "session": "2026-27",
+  "title": "UPMSP Class 10 Chapter-wise PYQ Taxonomy",
+  "source": "Official UPMSP (UP Board) Class 10 syllabus, academic session 2026-27",
+  "note": "Every paper in this collection is a full-syllabus paper, so each chapter links to all papers of its subject, grouped by exam year. Syllabus structure and chapter names follow the official 2026-27 syllabus PDFs; papers from 2022-2025 may include topics from older syllabus editions.",
+  "subjects": {
+    "801": {
+      "code": "801",
+      "name": "Hindi",
+      "slug": "hindi",
+      "syllabus": "syllabus/801-hindi-syllabus-2026-27.pdf",
+      "totalMarks": 70,
+      "groups": [
+        {
+          "id": "801-g1",
+          "name": "गद्य खण्ड",
+          "marks": 16,
+          "chapters": [
+            { "id": "801-c1", "name": "हिन्दी गद्य साहित्य का इतिहास (शुक्ल युग एवं शुक्लोत्तर युग)", "kind": "history" },
+            { "id": "801-c2", "name": "मित्रता — रामचन्द्र शुक्ल", "kind": "lesson" },
+            { "id": "801-c3", "name": "ममता — जयशंकर प्रसाद", "kind": "lesson" },
+            { "id": "801-c4", "name": "भारतीय संस्कृति — राजेन्द्र प्रसाद", "kind": "lesson" },
+            { "id": "801-c5", "name": "अजन्ता — भगवत शरण उपाध्याय", "kind": "lesson" },
+            { "id": "801-c6", "name": "क्या लिखूँ — पदुमलाल पुन्नालाल बख्शी", "kind": "lesson" },
+            { "id": "801-c7", "name": "ईर्ष्या तू न गयी मेरे मन से — रामधारी सिंह दिनकर", "kind": "lesson" },
+            { "id": "801-c8", "name": "पानी में चन्दा और चाँद पर आदमी — जय प्रकाश भारती", "kind": "lesson" }
+          ]
+        },
+        {
+          "id": "801-g2",
+          "name": "पद्य खण्ड",
+          "marks": 16,
+          "chapters": [
+            { "id": "801-c9", "name": "हिन्दी पद्य साहित्य का इतिहास (रीतिकाल एवं आधुनिक काल)", "kind": "history" },
+            { "id": "801-c10", "name": "सूरदास — पद", "kind": "lesson" },
+            { "id": "801-c11", "name": "तुलसीदास — धनुष भंग, वन पथ पर", "kind": "lesson" },
+            { "id": "801-c12", "name": "रसखान — सवैये, कवित्त", "kind": "lesson" },
+            { "id": "801-c13", "name": "बिहारी लाल — भक्ति नीति", "kind": "lesson" },
+            { "id": "801-c14", "name": "रामनरेश त्रिपाठी — स्वदेश प्रेम", "kind": "lesson" },
+            { "id": "801-c15", "name": "मैथिलीशरण गुप्त — भारतमाता का मंदिर", "kind": "lesson" },
+            { "id": "801-c16", "name": "महादेवी वर्मा — हिमालय से, वह शार्दूल सुन्दरी के प्रति", "kind": "lesson" },
+            { "id": "801-c17", "name": "सुमित्रानन्दन पंत — चींटी, चन्द्रलोक में प्रथम बार", "kind": "lesson" },
+            { "id": "801-c18", "name": "माखनलाल चतुर्वेदी — पुष्प की अभिलाषा, जवानी", "kind": "lesson" },
+            { "id": "801-c19", "name": "सुभद्रा कुमारी चौहान — झांसी की रानी की समाधि पर", "kind": "lesson" },
+            { "id": "801-c20", "name": "अशोक बाजपेयी — भाषा एकमात्र अनन्त है, युवा जंगल", "kind": "lesson" },
+            { "id": "801-c21", "name": "श्यामनारायण पाण्डेय — हल्दीघाटी", "kind": "lesson" },
+            { "id": "801-c22", "name": "केदारनाथ सिंह — नदी", "kind": "lesson" }
+          ]
+        },
+        {
+          "id": "801-g3",
+          "name": "खण्ड काव्य",
+          "marks": 3,
+          "chapters": [
+            { "id": "801-c23", "name": "खण्ड काव्य (जिलेवार निर्धारित पुस्तकें: मुक्तिदूत, ज्योति जवाहर, अग्रपूजा, मेवाड़ मुकुट, जय सुभाष, मातृ भूमि के लिये, कर्ण, कर्मवीर भरत, तुमुल)", "kind": "khand-kavya" }
+          ]
+        },
+        {
+          "id": "801-g4",
+          "name": "काव्य सौन्दर्य के तत्व",
+          "marks": 3,
+          "chapters": [
+            { "id": "801-c24", "name": "रस — हास्य एवं करुण रस (परिभाषा, उदाहरण एवं पहचान)", "kind": "kavya-tattva" },
+            { "id": "801-c25", "name": "अलंकार — उपमा, रूपक, उत्प्रेक्षा (लक्षण एवं उदाहरण)", "kind": "kavya-tattva" },
+            { "id": "801-c26", "name": "छन्द — सोरठा एवं रोला (लक्षण एवं उदाहरण)", "kind": "kavya-tattva" }
+          ]
+        },
+        {
+          "id": "801-g5",
+          "name": "संस्कृत खण्ड",
+          "marks": 14,
+          "chapters": [
+            { "id": "801-c27", "name": "वाराणसी", "kind": "sanskrit" },
+            { "id": "801-c28", "name": "देशभक्तः चन्द्रशेखरः", "kind": "sanskrit" },
+            { "id": "801-c29", "name": "भारतीयाः संस्कृतिः", "kind": "sanskrit" },
+            { "id": "801-c30", "name": "वीरः वीरेण पूज्यते", "kind": "sanskrit" },
+            { "id": "801-c31", "name": "आरूणिश्वेतकेतु संवादः", "kind": "sanskrit" },
+            { "id": "801-c32", "name": "जीवन-सूत्राणि", "kind": "sanskrit" },
+            { "id": "801-c33", "name": "प्रबुद्धोग्रामीणः", "kind": "sanskrit" },
+            { "id": "801-c34", "name": "केन किं वर्धतेः", "kind": "sanskrit" },
+            { "id": "801-c35", "name": "अन्योक्तिविलासः", "kind": "sanskrit" }
+          ]
+        },
+        {
+          "id": "801-g6",
+          "name": "पत्र लेखन",
+          "marks": 4,
+          "chapters": [
+            { "id": "801-c36", "name": "पत्र लेखन (औपचारिक एवं अनौपचारिक)", "kind": "writing" }
+          ]
+        },
+        {
+          "id": "801-g7",
+          "name": "व्याकरण",
+          "marks": 7,
+          "chapters": [
+            { "id": "801-c37", "name": "उपसर्ग (अ, अन्, अधि, अप, अनु, उप, सह, निर, अभि, परि, सु इत्यादि)", "kind": "grammar" },
+            { "id": "801-c38", "name": "समास — द्वन्द्व, द्विगु, कर्मधारय, बहुव्रीहि", "kind": "grammar" },
+            { "id": "801-c39", "name": "तद्भव, तत्सम शब्द एवं पर्यायवाची शब्द", "kind": "grammar" },
+            { "id": "801-c40", "name": "संस्कृत सर्वनाम — तद्, युष्मद्", "kind": "grammar" },
+            { "id": "801-c41", "name": "वाक्य का स्वरूप", "kind": "grammar" },
+            { "id": "801-c42", "name": "वाच्य — प्रयोग और वाच्य परिवर्तन", "kind": "grammar" },
+            { "id": "801-c43", "name": "पद परिचय — विकारी एवं अविकारी शब्द", "kind": "grammar" }
+          ]
+        },
+        {
+          "id": "801-g8",
+          "name": "निबन्ध",
+          "marks": 7,
+          "chapters": [
+            { "id": "801-c44", "name": "निबन्ध रचना (वैज्ञानिक, सामाजिक, धार्मिक, सांस्कृतिक, आर्थिक, स्वास्थ्य, शिक्षा, पर्यावरण एवं यातायात)", "kind": "writing" }
+          ]
+        }
+      ]
+    },
+    "802": {
+      "code": "802",
+      "name": "Elementary Hindi",
+      "slug": "elementary-hindi",
+      "syllabus": "syllabus/802-elementary-hindi-syllabus-2026-27.pdf",
+      "totalMarks": 70,
+      "groups": [
+        {
+          "id": "802-g1",
+          "name": "गद्य खण्ड",
+          "marks": 16,
+          "chapters": [
+            { "id": "802-c1", "name": "हिन्दी गद्य साहित्य का इतिहास (शुक्ल युग एवं शुक्लोत्तर युग)", "kind": "history" },
+            { "id": "802-c2", "name": "मित्रता — रामचन्द्र शुक्ल", "kind": "lesson" },
+            { "id": "802-c3", "name": "ममता — जयशंकर प्रसाद", "kind": "lesson" },
+            { "id": "802-c4", "name": "भारतीय संस्कृति — राजेन्द्र प्रसाद", "kind": "lesson" },
+            { "id": "802-c5", "name": "अजन्ता — भगवत शरण उपाध्याय", "kind": "lesson" }
+          ]
+        },
+        {
+          "id": "802-g2",
+          "name": "पद्य खण्ड",
+          "marks": 16,
+          "chapters": [
+            { "id": "802-c6", "name": "हिन्दी पद्य साहित्य का इतिहास (रीतिकाल एवं आधुनिक काल)", "kind": "history" },
+            { "id": "802-c7", "name": "सूरदास — पद", "kind": "lesson" },
+            { "id": "802-c8", "name": "तुलसीदास — धनुष भंग, वन पथ पर", "kind": "lesson" },
+            { "id": "802-c9", "name": "सुमित्रानन्दन पंत — चींटी, चन्द्रलोक में प्रथम बार", "kind": "lesson" },
+            { "id": "802-c10", "name": "रामनरेश त्रिपाठी — स्वदेश प्रेम", "kind": "lesson" },
+            { "id": "802-c11", "name": "सुभद्रा कुमारी चौहान — झांसी की रानी की समाधि पर", "kind": "lesson" }
+          ]
+        },
+        {
+          "id": "802-g3",
+          "name": "काव्य सौन्दर्य के तत्व",
+          "marks": 6,
+          "chapters": [
+            { "id": "802-c12", "name": "रस — हास्य एवं करुण रस (परिभाषा, लक्षण एवं उदाहरण)", "kind": "kavya-tattva" },
+            { "id": "802-c13", "name": "छन्द — दोहा एवं चौपाई (परिभाषा, लक्षण एवं उदाहरण)", "kind": "kavya-tattva" },
+            { "id": "802-c14", "name": "अलंकार — उपमा, रूपक, उत्प्रेक्षा (परिभाषा, लक्षण एवं उदाहरण)", "kind": "kavya-tattva" }
+          ]
+        },
+        {
+          "id": "802-g4",
+          "name": "संस्कृत खण्ड",
+          "marks": 14,
+          "chapters": [
+            { "id": "802-c15", "name": "वाराणसी", "kind": "sanskrit" },
+            { "id": "802-c16", "name": "भारतीयाः संस्कृतिः", "kind": "sanskrit" },
+            { "id": "802-c17", "name": "जीवन-सूत्राणि", "kind": "sanskrit" },
+            { "id": "802-c18", "name": "प्रबुद्धो ग्रामीणः", "kind": "sanskrit" },
+            { "id": "802-c19", "name": "अन्योक्तिविलासः", "kind": "sanskrit" }
+          ]
+        },
+        {
+          "id": "802-g5",
+          "name": "निबन्ध एवं लोकोक्ति",
+          "marks": 6,
+          "chapters": [
+            { "id": "802-c20", "name": "निबन्ध रचना (वैज्ञानिक, सांस्कृतिक, सामाजिक, स्वास्थ्य, शिक्षा, पर्यावरण, जनसंख्या एवं यातायात)", "kind": "writing" },
+            { "id": "802-c21", "name": "लोकोक्ति एवं मुहावरे (अर्थ एवं वाक्य प्रयोग)", "kind": "writing" }
+          ]
+        },
+        {
+          "id": "802-g6",
+          "name": "व्याकरण",
+          "marks": 12,
+          "chapters": [
+            { "id": "802-c22", "name": "समास — बहुव्रीहि, कर्मधारय", "kind": "grammar" },
+            { "id": "802-c23", "name": "पर्यायवाची शब्द", "kind": "grammar" },
+            { "id": "802-c24", "name": "विपरीतार्थी शब्द", "kind": "grammar" },
+            { "id": "802-c25", "name": "तद्भव एवं तत्सम शब्द", "kind": "grammar" },
+            { "id": "802-c26", "name": "वाक्यांश के लिए एक शब्द", "kind": "grammar" },
+            { "id": "802-c27", "name": "संस्कृत सर्वनाम — तद्, युष्मद्", "kind": "grammar" },
+            { "id": "802-c28", "name": "वाक्य का स्वरूप", "kind": "grammar" },
+            { "id": "802-c29", "name": "वाच्य — प्रयोग और वाच्य परिवर्तन", "kind": "grammar" },
+            { "id": "802-c30", "name": "पद परिचय — विकारी एवं अविकारी शब्द", "kind": "grammar" }
+          ]
+        }
+      ]
+    },
+    "817": {
+      "code": "817",
+      "name": "English",
+      "slug": "english",
+      "syllabus": "syllabus/817-english-syllabus-2026-27.pdf",
+      "totalMarks": 70,
+      "groups": [
+        {
+          "id": "817-g1",
+          "name": "Reading",
+          "marks": 10,
+          "chapters": [
+            { "id": "817-c1", "name": "Unseen Passages (MCQs, Short Answers & Vocabulary)", "kind": "skill" }
+          ]
+        },
+        {
+          "id": "817-g2",
+          "name": "Writing Skills",
+          "marks": 10,
+          "chapters": [
+            { "id": "817-c2", "name": "Letter (Formal / Informal) / Application", "kind": "writing" },
+            { "id": "817-c3", "name": "Descriptive Paragraph / Report / Article (Verbal & Figurative Input)", "kind": "writing" }
+          ]
+        },
+        {
+          "id": "817-g3",
+          "name": "Grammar",
+          "marks": 15,
+          "chapters": [
+            { "id": "817-c4", "name": "Parts of Speech", "kind": "grammar" },
+            { "id": "817-c5", "name": "Tenses", "kind": "grammar" },
+            { "id": "817-c6", "name": "Articles", "kind": "grammar" },
+            { "id": "817-c7", "name": "Reordering of Sentences", "kind": "grammar" },
+            { "id": "817-c8", "name": "Spellings", "kind": "grammar" },
+            { "id": "817-c9", "name": "Narration", "kind": "grammar" },
+            { "id": "817-c10", "name": "Voice (Active & Passive)", "kind": "grammar" },
+            { "id": "817-c11", "name": "Punctuation", "kind": "grammar" },
+            { "id": "817-c12", "name": "Translation (Hindi to English)", "kind": "grammar" }
+          ]
+        },
+        {
+          "id": "817-g4",
+          "name": "First Flight — Prose",
+          "marks": 15,
+          "chapters": [
+            { "id": "817-c13", "name": "A Letter to God — G.L. Fuentes", "kind": "lesson" },
+            { "id": "817-c14", "name": "Nelson Mandela: Long Walk to Freedom — Nelson Mandela", "kind": "lesson" },
+            { "id": "817-c15", "name": "Two Stories about Flying — Liam O'Flaherty & Frederick Forsyth", "kind": "lesson" },
+            { "id": "817-c16", "name": "From the Diary of Anne Frank — Anne Frank", "kind": "lesson" },
+            { "id": "817-c17", "name": "Glimpses of India — Lucio Rodrigues, Lokesh Abrol & Arup Kumar Datta", "kind": "lesson" },
+            { "id": "817-c18", "name": "Mijbil the Otter — Gavin Maxwell", "kind": "lesson" },
+            { "id": "817-c19", "name": "Madam Rides the Bus — Vallikkannan", "kind": "lesson" },
+            { "id": "817-c20", "name": "The Sermon at Benares", "kind": "lesson" },
+            { "id": "817-c21", "name": "The Proposal — Anton Chekov", "kind": "lesson" }
+          ]
+        },
+        {
+          "id": "817-g5",
+          "name": "First Flight — Poetry",
+          "marks": 8,
+          "chapters": [
+            { "id": "817-c22", "name": "Dust of Snow — Robert Frost", "kind": "poem" },
+            { "id": "817-c23", "name": "Fire and Ice — Robert Frost", "kind": "poem" },
+            { "id": "817-c24", "name": "A Tiger in the Zoo — Leslie Norris", "kind": "poem" },
+            { "id": "817-c25", "name": "How to Tell Wild Animals — Carolyn Wells", "kind": "poem" },
+            { "id": "817-c26", "name": "The Ball Poem — John Berryman", "kind": "poem" },
+            { "id": "817-c27", "name": "Amanda! — Robin Klein", "kind": "poem" },
+            { "id": "817-c28", "name": "The Trees — Adrienne Rich", "kind": "poem" },
+            { "id": "817-c29", "name": "Fog — Carl Sandburg", "kind": "poem" },
+            { "id": "817-c30", "name": "The Tale of Custard the Dragon — Ogden Nash", "kind": "poem" },
+            { "id": "817-c31", "name": "For Anne Gregory — William Butler Yeats", "kind": "poem" }
+          ]
+        },
+        {
+          "id": "817-g6",
+          "name": "Footprints Without Feet",
+          "marks": 12,
+          "chapters": [
+            { "id": "817-c32", "name": "A Triumph of Surgery — James Herriot", "kind": "lesson" },
+            { "id": "817-c33", "name": "The Thief's Story — Ruskin Bond", "kind": "lesson" },
+            { "id": "817-c34", "name": "The Midnight Visitor — Robert Arthur", "kind": "lesson" },
+            { "id": "817-c35", "name": "A Question of Trust — Victor Canning", "kind": "lesson" },
+            { "id": "817-c36", "name": "Footprints Without Feet — H.G. Wells", "kind": "lesson" },
+            { "id": "817-c37", "name": "The Making of a Scientist — Robert W. Peterson", "kind": "lesson" },
+            { "id": "817-c38", "name": "The Necklace — Guy De Maupassant", "kind": "lesson" },
+            { "id": "817-c39", "name": "Bholi — K.A. Abbas", "kind": "lesson" },
+            { "id": "817-c40", "name": "The Book That Saved the Earth — Claire Boiko", "kind": "lesson" }
+          ]
+        }
+      ]
+    },
+    "818": {
+      "code": "818",
+      "name": "Sanskrit",
+      "slug": "sanskrit",
+      "syllabus": "syllabus/818-sanskrit-syllabus-2026-27.pdf",
+      "totalMarks": 70,
+      "groups": [
+        {
+          "id": "818-g1",
+          "name": "गद्य",
+          "marks": 11,
+          "chapters": [
+            { "id": "818-c1", "name": "कविकुलगुरुः कालिदासः", "kind": "lesson" },
+            { "id": "818-c2", "name": "उद्भिज्ज-परिषद्", "kind": "lesson" },
+            { "id": "818-c3", "name": "नैतिकमूल्यानि", "kind": "lesson" },
+            { "id": "818-c4", "name": "विश्वकविः रवीन्द्रः", "kind": "lesson" },
+            { "id": "818-c5", "name": "कार्यं वा साधयेयं देहं वा पातयेयम्", "kind": "lesson" },
+            { "id": "818-c6", "name": "आदिशंकराचार्यः", "kind": "lesson" },
+            { "id": "818-c7", "name": "संस्कृतभाषायाः गौरवम्", "kind": "lesson" },
+            { "id": "818-c8", "name": "मदनमोहनमालवीयः", "kind": "lesson" },
+            { "id": "818-c9", "name": "जीवनं निहितं वने", "kind": "lesson" },
+            { "id": "818-c10", "name": "लोकमान्यः तिलकः", "kind": "lesson" },
+            { "id": "818-c11", "name": "गुरुनानकदेवः", "kind": "lesson" },
+            { "id": "818-c12", "name": "दीनबन्धुः ज्योतिबाफुले", "kind": "lesson" }
+          ]
+        },
+        {
+          "id": "818-g2",
+          "name": "पद्य",
+          "marks": 15,
+          "chapters": [
+            { "id": "818-c13", "name": "लक्ष्य-वेध-परीक्षा", "kind": "poem" },
+            { "id": "818-c14", "name": "वृक्षाणां चेतनत्वम", "kind": "poem" },
+            { "id": "818-c15", "name": "सूक्ति-सुधा", "kind": "poem" },
+            { "id": "818-c16", "name": "क्षान्तिसौख्यम्", "kind": "poem" },
+            { "id": "818-c17", "name": "विद्यार्थिचर्या", "kind": "poem" },
+            { "id": "818-c18", "name": "गीतामृतम्", "kind": "poem" },
+            { "id": "818-c19", "name": "जीव्याद् भारतवर्षम्", "kind": "poem" }
+          ]
+        },
+        {
+          "id": "818-g3",
+          "name": "आशुपाठ — कथा नाटक कौमुदी",
+          "marks": 9,
+          "chapters": [
+            { "id": "818-c20", "name": "महात्मनः संस्मरणानि", "kind": "ashupath" },
+            { "id": "818-c21", "name": "कारुणिको जीमूतवाहनः", "kind": "ashupath" },
+            { "id": "818-c22", "name": "धैर्यधनाः हि साधवः", "kind": "ashupath" },
+            { "id": "818-c23", "name": "यौतुकः पापसंचयः", "kind": "ashupath" },
+            { "id": "818-c24", "name": "भोजस्य शल्यचिकित्सा", "kind": "ashupath" },
+            { "id": "818-c25", "name": "ज्ञानं पूततरं सदा", "kind": "ashupath" },
+            { "id": "818-c26", "name": "वयं भारतीयाः", "kind": "ashupath" }
+          ]
+        },
+        {
+          "id": "818-g4",
+          "name": "व्याकरण",
+          "marks": 17,
+          "chapters": [
+            { "id": "818-c27", "name": "प्रत्याहारों का सामान्य परिचय एवं वर्णों का उच्चारण स्थान", "kind": "grammar" },
+            { "id": "818-c28", "name": "सन्धि — हल् सन्धि एवं विसर्ग सन्धि", "kind": "grammar" },
+            { "id": "818-c29", "name": "शब्द रूप (पुल्लिङ्ग, स्त्रीलिङ्ग, नपुंसकलिङ्ग)", "kind": "grammar" },
+            { "id": "818-c30", "name": "धातु रूप (लट्, लृट्, लोट्, लङ् तथा विधिलिङ्)", "kind": "grammar" },
+            { "id": "818-c31", "name": "समास — अव्ययीभाव, द्विगु, बहुव्रीहि", "kind": "grammar" },
+            { "id": "818-c32", "name": "कारक-विभक्ति", "kind": "grammar" },
+            { "id": "818-c33", "name": "प्रत्यय", "kind": "grammar" },
+            { "id": "818-c34", "name": "वाच्य-परिवर्तन", "kind": "grammar" }
+          ]
+        },
+        {
+          "id": "818-g5",
+          "name": "अनुवाद",
+          "marks": 6,
+          "chapters": [
+            { "id": "818-c35", "name": "हिन्दी वाक्यों का संस्कृत में अनुवाद", "kind": "translation" }
+          ]
+        },
+        {
+          "id": "818-g6",
+          "name": "रचना",
+          "marks": 12,
+          "chapters": [
+            { "id": "818-c36", "name": "संस्कृत निबन्ध (कम से कम आठ वाक्य)", "kind": "writing" },
+            { "id": "818-c37", "name": "संस्कृत पदों का वाक्यों में प्रयोग", "kind": "writing" }
+          ]
+        }
+      ]
+    },
+    "819": {
+      "code": "819",
+      "name": "Pali",
+      "slug": "pali",
+      "syllabus": "syllabus/819-pali-syllabus-2026-27.pdf",
+      "totalMarks": 70,
+      "groups": [
+        {
+          "id": "819-g1",
+          "name": "गद्य — जातकावलि (पाठ 8–14)",
+          "marks": 15,
+          "chapters": [
+            { "id": "819-c1", "name": "करंगमिगजातकं (पाठ 8)", "kind": "lesson" },
+            { "id": "819-c2", "name": "जवसकुणजातकं (पाठ 9)", "kind": "lesson" },
+            { "id": "819-c3", "name": "ससजातकं (पाठ 10)", "kind": "lesson" },
+            { "id": "819-c4", "name": "मतकभत्तजातकं (पाठ 11)", "kind": "lesson" },
+            { "id": "819-c5", "name": "बावेरूजातकं (पाठ 12)", "kind": "lesson" },
+            { "id": "819-c6", "name": "बलाहस्सजातकं (पाठ 13)", "kind": "lesson" },
+            { "id": "819-c7", "name": "सुप्पारकजातकं (पाठ 14)", "kind": "lesson" }
+          ]
+        },
+        {
+          "id": "819-g2",
+          "name": "पद्य — धम्मपद (पाठ 6–10)",
+          "marks": 15,
+          "chapters": [
+            { "id": "819-c8", "name": "पण्डितवग्गो (पाठ 6)", "kind": "poem" },
+            { "id": "819-c9", "name": "अरहन्तवग्गो (पाठ 7)", "kind": "poem" },
+            { "id": "819-c10", "name": "सहस्सवग्गो (पाठ 8)", "kind": "poem" },
+            { "id": "819-c11", "name": "पापवग्गो (पाठ 9)", "kind": "poem" },
+            { "id": "819-c12", "name": "दण्डवग्गो (पाठ 10)", "kind": "poem" }
+          ]
+        },
+        {
+          "id": "819-g3",
+          "name": "अपठित गद्य",
+          "marks": 5,
+          "chapters": [
+            { "id": "819-c13", "name": "वेदब्भजातकं", "kind": "apathit" },
+            { "id": "819-c14", "name": "राजोवादजातकं", "kind": "apathit" },
+            { "id": "819-c15", "name": "मखादेव-जातकं", "kind": "apathit" }
+          ]
+        },
+        {
+          "id": "819-g4",
+          "name": "सिगालवादसुत्तं",
+          "marks": 10,
+          "chapters": [
+            { "id": "819-c16", "name": "सिगालवादसुत्तं — विषयवस्तु, निदान कथा, मित्र के गुण एवं अमित्र के लक्षण", "kind": "lesson" }
+          ]
+        },
+        {
+          "id": "819-g5",
+          "name": "व्याकरण",
+          "marks": 15,
+          "chapters": [
+            { "id": "819-c17", "name": "शब्द रूप — पुल्लिङ्ग (मुनि, भिक्खु), स्त्रीलिङ्ग (लता, इत्थि), नपुंसकलिङ्ग (आयु, पोत्थक)", "kind": "grammar" },
+            { "id": "819-c18", "name": "धातु रूप — भविष्यत् काल एवं लोट् लकार (भू, हस, वद, चज, दिस, नम, सर)", "kind": "grammar" },
+            { "id": "819-c19", "name": "सन्धि — व्यंजन सन्धि", "kind": "grammar" },
+            { "id": "819-c20", "name": "समास — कर्मधारय एवं द्वन्द्व समास", "kind": "grammar" }
+          ]
+        },
+        {
+          "id": "819-g6",
+          "name": "अनुवाद एवं निबन्ध",
+          "marks": 5,
+          "chapters": [
+            { "id": "819-c21", "name": "अनुवाद — वर्तमान एवं भविष्यत् कालिक क्रिया में हिन्दी वाक्यों का पालि अनुवाद", "kind": "translation" },
+            { "id": "819-c22", "name": "पालि भाषा में निबन्ध (कुसीनारा, बोधगया, पालि भाषा, राजा अशोक, बुद्धधम्मो, इसिपतनं, यातायात-सुरक्खा)", "kind": "writing" }
+          ]
+        },
+        {
+          "id": "819-g7",
+          "name": "पालि साहित्य का इतिहास",
+          "marks": 5,
+          "chapters": [
+            { "id": "819-c23", "name": "पालि साहित्य का इतिहास — द्वितीय संगीति, तृतीय संगीति, विनयपिटक एवं अभिधम्मपिटक", "kind": "history" }
+          ]
+        }
+      ]
+    },
+    "822": {
+      "code": "822",
+      "name": "Mathematics",
+      "slug": "mathematics",
+      "syllabus": "syllabus/822-mathematics-syllabus-2026-27.pdf",
+      "totalMarks": 70,
+      "groups": [
+        {
+          "id": "822-g1",
+          "name": "संख्या पद्धति",
+          "marks": 5,
+          "chapters": [
+            { "id": "822-c1", "name": "वास्तविक संख्याएँ (अंकगणित का आधारभूत प्रमेय, अपरिमेय संख्याएँ)", "kind": "chapter" }
+          ]
+        },
+        {
+          "id": "822-g2",
+          "name": "बीजगणित",
+          "marks": 18,
+          "chapters": [
+            { "id": "822-c2", "name": "बहुपद", "kind": "chapter" },
+            { "id": "822-c3", "name": "दो चर वाले रैखिक समीकरण युग्म", "kind": "chapter" },
+            { "id": "822-c4", "name": "द्विघात समीकरण", "kind": "chapter" },
+            { "id": "822-c5", "name": "समान्तर श्रेणियाँ", "kind": "chapter" }
+          ]
+        },
+        {
+          "id": "822-g3",
+          "name": "निर्देशांक ज्यामिति",
+          "marks": 5,
+          "chapters": [
+            { "id": "822-c6", "name": "निर्देशांक ज्यामिति (दूरी सूत्र, विभाजन सूत्र)", "kind": "chapter" }
+          ]
+        },
+        {
+          "id": "822-g4",
+          "name": "ज्यामिति",
+          "marks": 10,
+          "chapters": [
+            { "id": "822-c7", "name": "त्रिभुज (समरूपता)", "kind": "chapter" },
+            { "id": "822-c8", "name": "वृत्त (स्पर्श रेखा, स्पर्श बिन्दु)", "kind": "chapter" }
+          ]
+        },
+        {
+          "id": "822-g5",
+          "name": "त्रिकोणमिति",
+          "marks": 12,
+          "chapters": [
+            { "id": "822-c9", "name": "त्रिकोणमिति का परिचय एवं त्रिकोणमितीय सर्वसमिकाएँ", "kind": "chapter" },
+            { "id": "822-c10", "name": "ऊँचाई और दूरी (उन्नयन एवं अवनमन कोण)", "kind": "chapter" }
+          ]
+        },
+        {
+          "id": "822-g6",
+          "name": "मेन्सुरेशन",
+          "marks": 10,
+          "chapters": [
+            { "id": "822-c11", "name": "वृत्तों से सम्बन्धित क्षेत्रफल (त्रिज्यखंड एवं वृत्तखंड)", "kind": "chapter" },
+            { "id": "822-c12", "name": "पृष्ठीय क्षेत्रफल और आयतन (ठोसों का संयोजन)", "kind": "chapter" }
+          ]
+        },
+        {
+          "id": "822-g7",
+          "name": "सांख्यिकी तथा प्रायिकता",
+          "marks": 10,
+          "chapters": [
+            { "id": "822-c13", "name": "सांख्यिकी (माध्य, माध्यिका एवं बहुलक)", "kind": "chapter" },
+            { "id": "822-c14", "name": "प्रायिकता", "kind": "chapter" }
+          ]
+        }
+      ]
+    },
+    "824": {
+      "code": "824",
+      "name": "Science",
+      "slug": "science",
+      "syllabus": "syllabus/824-science-syllabus-2026-27.pdf",
+      "totalMarks": 70,
+      "groups": [
+        {
+          "id": "824-g1",
+          "name": "रासायनिक पदार्थ — प्रकृति एवं व्यवहार",
+          "marks": 20,
+          "chapters": [
+            { "id": "824-c1", "name": "रासायनिक अभिक्रियाएँ एवं समीकरण", "kind": "chapter" },
+            { "id": "824-c2", "name": "अम्ल, क्षार एवं लवण", "kind": "chapter" },
+            { "id": "824-c3", "name": "धातु एवं अधातु", "kind": "chapter" },
+            { "id": "824-c4", "name": "कार्बन एवं उसके यौगिक", "kind": "chapter" }
+          ]
+        },
+        {
+          "id": "824-g2",
+          "name": "जैव जगत",
+          "marks": 20,
+          "chapters": [
+            { "id": "824-c5", "name": "जैव प्रक्रम (पोषण, श्वसन, परिवहन, उत्सर्जन)", "kind": "chapter" },
+            { "id": "824-c6", "name": "नियंत्रण एवं समन्वय", "kind": "chapter" },
+            { "id": "824-c7", "name": "जीव जनन कैसे करते हैं?", "kind": "chapter" },
+            { "id": "824-c8", "name": "आनुवंशिकता (मेंडल के नियम, लिंग निर्धारण)", "kind": "chapter" }
+          ]
+        },
+        {
+          "id": "824-g3",
+          "name": "प्राकृतिक घटनाएँ",
+          "marks": 12,
+          "chapters": [
+            { "id": "824-c9", "name": "प्रकाश — परावर्तन तथा अपवर्तन (दर्पण, लेंस, प्रिज्म)", "kind": "chapter" },
+            { "id": "824-c10", "name": "मानव नेत्र तथा रंगबिरंगा संसार (दृष्टि दोष, विक्षेपण, प्रकीर्णन)", "kind": "chapter" }
+          ]
+        },
+        {
+          "id": "824-g4",
+          "name": "विद्युत का प्रभाव",
+          "marks": 13,
+          "chapters": [
+            { "id": "824-c11", "name": "विद्युत (ओम का नियम, प्रतिरोध, विद्युत शक्ति)", "kind": "chapter" },
+            { "id": "824-c12", "name": "विद्युत धारा का चुम्बकीय प्रभाव", "kind": "chapter" }
+          ]
+        },
+        {
+          "id": "824-g5",
+          "name": "प्राकृतिक संसाधन",
+          "marks": 5,
+          "chapters": [
+            { "id": "824-c13", "name": "हमारा पर्यावरण (पारितंत्र, ओजोन अपक्षयन, अपशिष्ट प्रबंधन)", "kind": "chapter" }
+          ]
+        }
+      ]
+    },
+    "825": {
+      "code": "825",
+      "name": "Social Science",
+      "slug": "social-science",
+      "syllabus": "syllabus/825-social-science-syllabus-2026-27.pdf",
+      "totalMarks": 70,
+      "groups": [
+        {
+          "id": "825-g1",
+          "name": "इतिहास — भारत और समकालीन विश्व-2",
+          "marks": 20,
+          "chapters": [
+            { "id": "825-c1", "name": "यूरोप में राष्ट्रवाद का उदय", "kind": "chapter" },
+            { "id": "825-c2", "name": "भारत में राष्ट्रवाद", "kind": "chapter" },
+            { "id": "825-c3", "name": "भूमण्डलीकृत विश्व का बनना", "kind": "chapter" },
+            { "id": "825-c4", "name": "औद्योगीकरण का युग", "kind": "chapter" },
+            { "id": "825-c5", "name": "मुद्रण संस्कृति और आधुनिक दुनिया", "kind": "chapter" }
+          ]
+        },
+        {
+          "id": "825-g2",
+          "name": "भूगोल — समकालीन भारत-2",
+          "marks": 20,
+          "chapters": [
+            { "id": "825-c6", "name": "संसाधन एवं विकास", "kind": "chapter" },
+            { "id": "825-c7", "name": "वन एवं वन्य जीव संसाधन", "kind": "chapter" },
+            { "id": "825-c8", "name": "जल संसाधन", "kind": "chapter" },
+            { "id": "825-c9", "name": "कृषि", "kind": "chapter" },
+            { "id": "825-c10", "name": "खनिज तथा ऊर्जा संसाधन", "kind": "chapter" },
+            { "id": "825-c11", "name": "विनिर्माण उद्योग", "kind": "chapter" },
+            { "id": "825-c12", "name": "राष्ट्रीय अर्थव्यवस्था की जीवन रेखाएँ", "kind": "chapter" }
+          ]
+        },
+        {
+          "id": "825-g3",
+          "name": "नागरिक शास्त्र — लोकतांत्रिक राजनीति-2",
+          "marks": 15,
+          "chapters": [
+            { "id": "825-c13", "name": "सत्ता की साझेदारी", "kind": "chapter" },
+            { "id": "825-c14", "name": "संघवाद", "kind": "chapter" },
+            { "id": "825-c15", "name": "जाति, धर्म और लैंगिक मसले", "kind": "chapter" },
+            { "id": "825-c16", "name": "राजनीतिक दल", "kind": "chapter" },
+            { "id": "825-c17", "name": "लोकतंत्र के परिणाम", "kind": "chapter" }
+          ]
+        },
+        {
+          "id": "825-g4",
+          "name": "अर्थशास्त्र — आर्थिक विकास की समझ",
+          "marks": 15,
+          "chapters": [
+            { "id": "825-c18", "name": "विकास", "kind": "chapter" },
+            { "id": "825-c19", "name": "भारतीय अर्थव्यवस्था के क्षेत्रक", "kind": "chapter" },
+            { "id": "825-c20", "name": "मुद्रा और साख", "kind": "chapter" },
+            { "id": "825-c21", "name": "वैश्वीकरण और भारतीय अर्थव्यवस्था", "kind": "chapter" },
+            { "id": "825-c22", "name": "उपभोक्ता अधिकार", "kind": "chapter" }
+          ]
+        },
+        {
+          "id": "825-g5",
+          "name": "मानचित्र कार्य",
+          "marksNote": "इतिहास 5 + भूगोल 5 (दोनों इकाइयों के अंकों में सम्मिलित)",
+          "chapters": [
+            { "id": "825-c23", "name": "मानचित्र कार्य (इतिहास एवं भूगोल)", "kind": "map" }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -4,6 +4,8 @@
 
 `72 PDFs` · `10.80 MB` · `7 subjects` · `4 paper types` · `0 SHA-256 archive collisions` · `offline dashboard included`
 
+> **Class 10 PYQ 2022-2026 (Year-wise & Chapter-wise):** open [`pyq-2022-2026/index.html`](pyq-2022-2026/index.html) for all 187 allowed-subject UPMSP Class 10 previous-year papers, grouped year-wise and navigable chapter-wise with official 2026-27 syllabus PDFs.
+
 > **Jaldi shuru karein:** Chrome mein [`index.html`](index.html) kholo. Search box mein subject, code, year, set ya paper type likho; subject/year/type chips se filter karo; kisi card par **Open PDF** dabao to pura paper khulega, **Preview** se page 1 aur SHA-256 dikhega, aur star dabane par paper **Saved** list mein aa jayega.
 
 ---
@@ -12,7 +14,7 @@
 
 1. **Interactive library:** open [`index.html`](index.html) in Chrome. Everything works offline from `file://`; metadata is embedded, and PDFs, thumbnails and guide images load from relative paths.
 2. **Visual overview:** open [`images/01-collection-overview.png`](images/01-collection-overview.png), or use the **Visual guide** and **Contact sheets** tabs inside the dashboard.
-3. **All collections:** open [`../START-HERE.html`](../START-HERE.html) for the library hub, or open [`README.md`](README.md), [`index.csv`](index.csv), [`manifest.json`](manifest.json) and [`checksums.sha256`](checksums.sha256) directly.
+3. **PYQ 2022-2026 library:** open [`pyq-2022-2026/index.html`](pyq-2022-2026/index.html) for the year-wise and chapter-wise dashboard of all 187 Class 10 PYQs, or open [`README.md`](README.md), [`index.csv`](index.csv), [`manifest.json`](manifest.json) and [`checksums.sha256`](checksums.sha256) directly.
 
 Full path on the phone:
 
@@ -281,7 +283,7 @@ On Android without a terminal, use any SHA-256 checker app and compare with the 
 3. Kisi card par **Open PDF** dabao to pura paper khulega. **Preview** se pehla page, pages count, session, source link aur SHA-256 dikhega.
 4. Paper ko baad ke liye rakhna ho to star dabao; **Saved** button se sirf saved papers dikhenge.
 5. Poori library ka overview dekhne ke liye **Visual guide** aur **Contact sheets** tabs kholo.
-6. Purani saari collections ek jagah dekhne ke liye `../START-HERE.html` kholo.
+6. Class 10 PYQ 2022-2026 ko year-wise aur chapter-wise dekhne ke liye `pyq-2022-2026/index.html` kholo.
 
 ---
 

@@ -18,8 +18,9 @@ Open index.html in Chrome for the interactive offline library:
   - browse the visual guide and subject contact sheets inside the page
   - open the full PDF with one tap
 
-Open ../START-HERE.html for the full library hub covering every folder under
-/sdcard/Download/UP-Board-Papers.
+Open pyq-2022-2026/index.html for the Class 10 PYQ 2022-2026 dashboard
+(year-wise and chapter-wise view of all 187 allowed-subject papers with
+official syllabus PDFs).
 
 TOTALS
 ------

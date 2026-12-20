@@ -9,7 +9,7 @@ Searchable offline library of **187 UP Board Class 10 previous-year question pap
 - **All papers** — search, subject/year filters, sorting, saved shortlist (localStorage), page-1 preview modal with SHA-256 and file path, direct PDF open.
 - **Visual guide & contact sheets** — 5 infographics and 8 subject contact sheets.
 - **Official syllabus PDFs** — bundled in `syllabus/` and linked from each subject panel.
-- **Subject-wise PYQ analysis (TXT)** — [`UP_Board_Class10_PYQ_2022-2026_SubjectWise_Analysis.txt`](UP_Board_Class10_PYQ_2022-2026_SubjectWise_Analysis.txt): exam pattern, marks split, syllabus weightage, OCR topic-frequency, must-study list and actual board wording for all 187 papers (2022-2026) across the 8 subjects.
+- **Subject-wise PYQ analysis (HTML + TXT)** — open [`analysis.html`](analysis.html) for the styled, searchable version; raw text is [`UP_Board_Class10_PYQ_2022-2026_SubjectWise_Analysis.txt`](UP_Board_Class10_PYQ_2022-2026_SubjectWise_Analysis.txt). Both cover exam pattern, marks split, syllabus weightage, OCR topic-frequency, must-study list and actual board wording for all 187 papers (2022-2026) across the 8 subjects.
 
 ## Coverage
 

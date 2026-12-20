@@ -417,6 +417,7 @@ pre.code .y{color:#fde68a}
       <button class="tab" type="button" data-view="guide">Visual guide</button>
       <button class="tab" type="button" data-view="sheets">Contact sheets</button>
       <button class="tab" type="button" data-view="about">About</button>
+      <a class="tab" href="analysis.html" title="Subject-wise analysis of all 187 papers (2022-2026)">Analysis</a>
     </nav>
     <div class="topbar-actions">
       <a class="icon-btn" href="../index.html" title="Library hub" aria-label="Library hub">
@@ -590,7 +591,7 @@ pre.code .y{color:#fde68a}
 
 <footer class="footer">
   <div class="wrap footer-inner">
-    <span>UP Board Class 10 PYQ 2022-2026 · Year-wise &amp; Chapter-wise · <a href="manifest.json" target="_blank" rel="noopener">manifest.json</a> · <a href="chapters.json" target="_blank" rel="noopener">chapters.json</a></span>
+    <span>UP Board Class 10 PYQ 2022-2026 · Year-wise &amp; Chapter-wise · <a href="manifest.json" target="_blank" rel="noopener">manifest.json</a> · <a href="chapters.json" target="_blank" rel="noopener">chapters.json</a> · <a href="analysis.html">Analysis</a></span>
     <span><a href="../index.html">Library hub</a> · <a href="#about" data-goto="about">About</a></span>
   </div>
 </footer>
@@ -978,7 +979,7 @@ const CH = {"session":"2026-27","title":"UPMSP Class 10 Chapter-wise PYQ Taxonom
       ["Documentation", (DATA.documentation || []).join(", ")]
     ];
     $("#aboutKv").innerHTML = kv.map((r) => `<dt>${esc(r[0])}</dt><dd>${esc(r[1])}</dd>`).join("");
-    const docs = [["manifest.json", "Full metadata"], ["chapters.json", "Official chapter taxonomy"], ["index.csv", "Paper spreadsheet"], ["checksums.sha256", "SHA-256 list"], ["README.md", "Readme"], ["README.txt", "Plain readme"]];
+    const docs = [["analysis.html", "Subject-wise analysis"], ["UP_Board_Class10_PYQ_2022-2026_SubjectWise_Analysis.txt", "Analysis TXT"], ["manifest.json", "Full metadata"], ["chapters.json", "Official chapter taxonomy"], ["index.csv", "Paper spreadsheet"], ["checksums.sha256", "SHA-256 list"], ["README.md", "Readme"], ["README.txt", "Plain readme"]];
     $("#aboutLinks").innerHTML = `<div class="file-links" style="grid-column:1/-1">` + docs.map((d) => `<a class="file-link" href="${esc(d[0])}" target="_blank" rel="noopener">${esc(d[0])}<span>${esc(d[1])}</span></a>`).join("") + `</div>`;
     const integ = DATA.integrity || {};
     const checks = [
